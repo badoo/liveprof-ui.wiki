@@ -29,6 +29,7 @@ What is the historical trend for execution time of a page/function? and so on.
 * [Flame graph](https://github.com/badoo/liveprof-ui/wiki/Web-interface#Flame-graph)
 * [Find method usage](https://github.com/badoo/liveprof-ui/wiki/Web-interface#Find-method-usage)
 * [Most changed snapshots](https://github.com/badoo/liveprof-ui/wiki/Web-interface#Most-changed-snapshots)
+## [Performance investigation guide](https://github.com/badoo/liveprof-ui/wiki/Performance-investigation-guide)
 ## [Customisation](https://github.com/badoo/liveprof-ui/wiki/Customisation)
 ## [Tests](https://github.com/badoo/liveprof-ui/wiki/Tests)
 ## [Troubleshooting](https://github.com/badoo/liveprof-ui/wiki/Troubleshooting)
