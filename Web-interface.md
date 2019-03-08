@@ -59,13 +59,23 @@ You also can get a flame graph by differences of param between two dates. To  us
 Find method usage
 =================
 
-On this page you can see when the method was called last time. It may be helpful for refactoring purposes and find unused methods. 
+On this page you can see when the method was called last time. It may be helpful for refactoring purposes and find unused methods.
+You can enter a part of the method name and select the needed method from the dropdown list. Also  you can choose a number of days when you would like to check the method usage.
+
+The result table contains a list of snapshots when the method was used last time. You can sort this table by any column.
+
 
 ![Method usage page](https://raw.githubusercontent.com/badoo/liveprof-ui/master/images/method_usage.png)
 
 Most changed snapshots
 ======================
 
-On this page you can see the most changed methods in any requests for two dates, for example, today and a week ago. It can help to find a place of a potential performance problem. 
+On this page you can see the most changed methods in any requests for two dates, for example, today and a week ago. It can help to find a place of a potential performance problem.
+
+Select the period, parameter and mode. The default there is 3 months period and "Snapshots" mode.
+There are 3 available modes:
+* Snapshots - returns the list of the most changed snapshots - the easiest way to find a performance issue
+* Methods exclude children - the list of the most changed methods exclude children methods usage
+* Methods include children - the list of the most changed methods with children methods usage 
 
 ![Top difference snapshots page](https://raw.githubusercontent.com/badoo/liveprof-ui/master/images/top_diff_with_info.png)
