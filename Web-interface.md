@@ -1,15 +1,18 @@
 Profile list
 ============
 
-By default you see the profile list page with last aggregated snapshots grouped by app and label.
+This is a default page of Live Profiler UI. You can see last aggregated snapshots grouped by app and label.
 All column in the table are sortable.
 You can find a snapshot by part of the label.
-Each snapshot has links to pages:
-- /profiler/tree-view.phtml - methods tree view with stats and graphs of each method
-- /profiler/result-diff.phtml - snapshots diff interface, allows to compare two snapshots with different dates
-- /profiler/list-view.phtml - methods list view with full list of called methods
-- /profiler/result-flamegraph.phtml - flame graph of last snapshot data
-Also on this page you can rebuild a custom snapshot with today's fresh data
+
+Each snapshot has next actions:
+* [/profiler/tree-view.phtml](https://github.com/badoo/liveprof-ui/wiki/Web-interface#Methods-tree) - a link to method tree page with stats and graphs of each method
+* [/profiler/result-diff.phtml](https://github.com/badoo/liveprof-ui/wiki/Web-interface#Snapshots-comparison-interface) - a link to snapshots comparison interface, allows to compare two snapshots with different dates
+* [/profiler/list-view.phtml](https://github.com/badoo/liveprof-ui/wiki/Web-interface#Method-list) - a link to method list page with full list of called methods
+* [/profiler/result-flamegraph.phtml](https://github.com/badoo/liveprof-ui/wiki/Web-interface#Flame-graph) - a link to flame graph page of last snapshot data
+* a button to rebuild today's snapshot - it's helpful if you need to see request's fresh data
+
+Also on this page you can rebuild a custom snapshot with today's fresh data. To do it just select an app and label and tap the button "Aggregate today snapshot"
 
 ![Profile list page](https://raw.githubusercontent.com/badoo/liveprof-ui/master/images/profile_list_page_with_info.png)
 
@@ -17,6 +20,11 @@ Methods tree
 ============
 
 On this page you can see graphs for every collected parameters and every methods up to 6 months. Each graphs also included children stats. It helps to see the history of changes, stats for this method, the method's parents amd the method's children.
+
+There are 3 main blocks on this page:
+* page settings. You can choose a graph period, select which graphs you would like to see and show/hide children's lines on graphs
+* graphs for each params selected above in "Select graphs" section
+* tables with current method's, its children's and parents' stats. Each table are sortable and sorted by first param by default. If you tab on the method name you will go to this method's stat page. An icon in the first column follows to [method usage page](https://github.com/badoo/liveprof-ui/wiki/Web-interface#Find-method-usage) for this method
 
 ![Methods_tree page](https://raw.githubusercontent.com/badoo/liveprof-ui/master/images/methods_tree_with_info.png)
 
