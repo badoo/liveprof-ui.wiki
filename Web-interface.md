@@ -38,14 +38,21 @@ On this page you can see full method list for current request. It allows to sort
 Snapshots comparison interface
 ==============================
 
-It's a differences interface to compare particular request for two dates and see what became worse.
+It's a page to compare particular request for two dates and see what became worse.
+You can choose a dates interval and a parameter.
+Table sorted by changing of the parameter value for each method on each date. The most changed methods are placed on the top. 
+First column contains a changed method with a link to [method tree page](https://github.com/badoo/liveprof-ui/wiki/Web-interface#Methods-tree). Next columns - param difference, calls count on first and second dates. Last column are the most useful and contains the list of children sorted by the param changes.
+
+Also the page has a button "Go to flame graph" to [flame graph page](https://github.com/badoo/liveprof-ui/wiki/Web-interface#Flame-graph) in diff mode.
 
 ![Snapshots diff page](https://raw.githubusercontent.com/badoo/liveprof-ui/master/images/snapshots_diff_with_info.png)
 
 Flame graph
 ============
 
-On this page you can see [flame graph](http://www.brendangregg.com/flamegraphs.html) of the last aggregated request
+On this page you can see [flame graph](http://www.brendangregg.com/flamegraphs.html) of the last aggregated request. You can choose one of parameter you would like to check: time or memory usage.
+
+You also can get a flame graph by differences of param between two dates. To  use this mode just select "use diff" checkbox. It's a good way to find out which method became slower or use more memory.  
 
 ![Flame graph page](https://raw.githubusercontent.com/badoo/liveprof-ui/master/images/flame_graph.png)
 
