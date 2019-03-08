@@ -1,4 +1,4 @@
-Tips of solving a performance issue:
+Tips to solve a performance issue:
 1. If you do not know in advance what to look for, then go to [most changed snapshots page](https://github.com/badoo/liveprof-ui/wiki/Web-interface#Most-changed-snapshots).
 Select the period and mode. The default there is 3 months period and snapshots mode. In this mode, a list of the most changed snapshots is displayed.
 How it works: To calculate the changes, the period is divided in half. In each half, snapshots are grouped by app and label and sorted by parameter in ascending order. For each app and label, the snapshot corresponding to p10 (10% percentile) from the first half and p90 (90% percentile) from the second one is selected. The final list is sorted by p90 and p10 difference values, i.e. just get the list without bursts.
