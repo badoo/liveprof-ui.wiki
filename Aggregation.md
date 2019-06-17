@@ -9,10 +9,10 @@ By default the script tries to aggregate profiles for last 3 days to process ski
 Aggregation process conveniently to use with docker. You have to set properly database connections for the profiler's and aggregator's data.
 To run manual aggregation:
 ```bash
-docker-compose run --rm  --entrypoint '/usr/local/bin/php /app/bin/cli.php aggregator:aggregate-manual app label YYYY-MM-DD' web
+docker-compose run --rm  --entrypoint '/usr/local/bin/php /app/bin/cli.php aggregator:aggregate-manual label app YYYY-MM-DD' web
 ```
 
 Manual aggregation without docker:
 ```bash
-AGGREGATOR_CONFIG_PATH=%PATH_TO_CONFIG% /usr/local/bin/php %PATH_TO_PROJECT%/bin/cli.php aggregator:aggregate-manual app label YYYY-MM-DD
+AGGREGATOR_CONFIG_PATH=%PATH_TO_CONFIG% /usr/local/bin/php %PATH_TO_PROJECT%/bin/cli.php aggregator:aggregate-manual label app YYYY-MM-DD
 ``` 
